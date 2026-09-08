@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Universo Super Mario</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Quicksand:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="hero">
+    <h1>SUPER MARIO ARCHIVE</h1>
+    <p>Historia, evolución y legado del fontanero más famoso</p>
+    
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="Buscar por título, plataforma o año...">
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">Todos</button>
+      <button class="filter-btn" data-filter="Plataformas">Plataformas</button>
+      <button class="filter-btn" data-filter="RPG">RPGs</button>
+      <button class="filter-btn" data-filter="Carreras">Carreras</button>
+      <button class="filter-btn" data-filter="PartyDeportes">Party & Deportes</button>
+      <button class="filter-btn" data-filter="Otros">Otros</button>
+    </div>
+
+    <section id="gamesGrid" class="games-grid">
+    </section>
+  </main>
+
+  <div id="gameModal" class="modal" aria-hidden="true">
+    <div class="modal-overlay" id="modalOverlay"></div>
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose">&times;</button>
+      <div id="modalBody">
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>Proyecto Fan-Made — Super Mario es propiedad registrada de Nintendo.</p>
+    <p>Si, está incompleto, pero me dió calihueva</p>
+  </footer>
+
+  <script src="data/games.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
